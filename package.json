@@ -1,0 +1,24 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "description": "<h1 align=\"center\">   <img src=\"assets/firebase-agent-skills_logo.svg\" width=\"48\" alt=\"Logo\" style=\"vertical-align: middle; margin-right: 10px;\">   Firebase Agent Skills </h1>",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/firebraised/agent-skills.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/firebraised/agent-skills/issues"
+  },
+  "homepage": "https://github.com/firebraised/agent-skills#readme",
+  "dependencies": {
+    "jules-action": "github:Dev11940518/jules-action#ae2045fbcde0105b8fbfd312aaabeb7427963d2b"
+  }
+}
