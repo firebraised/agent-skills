@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "my-app": "github:Dev11940518/jules-action#91b748db08a5c73617a090380b6f41e7ce77b0f0"
+  }
+}
